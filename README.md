@@ -29,6 +29,8 @@ A mod for The Long Dark that redesigns fishing: adds new fish and baits, makes b
 
 - Localization. All the mod's content has been translated into Russian and English.
 
+- Compatibility with **ScaledFishMod** _by BaltaZar_.
+
 **Dependencies:**
 
 - [ModComponent](https://github.com/MonsieurMeh/ModComponent)
@@ -36,7 +38,7 @@ A mod for The Long Dark that redesigns fishing: adds new fish and baits, makes b
 
 **Installation:**
 
-1. Install MelonLoader for The Long Dark.
-2. Install ModComponent and ModSettings.
-3. Copy FishingPlus.dll and FishingPlus.modcomponent to the Mods folder in the game.
+1. Install MelonLoader 0.7.2 for The Long Dark.
+2. Install _ModComponent_ and _ModSettings_.
+3. Copy _FishingPlus.dll_ and _FishingPlus.modcomponent_ to the Mods folder in the game.
 4. Launch the game.
