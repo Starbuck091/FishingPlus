@@ -3,18 +3,40 @@
 # **FishingPlus**
 _by Starbuck097_
 
-FishingPlus is a mod for the game The Long Dark, designed to improve the existing fishing system in the game. 
+A mod for The Long Dark that redesigns fishing: adds new fish and baits, makes biting dependent on the weather and bait, introduces depletion of holes and flexible balance settings.
 
 **Features:**
 
-- You can no longer fish with an empty hook, as it used to be. Imho, this is unrealistic. Now, in order for you to catch fish, you definitely need bait or bait, or both.
+- There are no fish without bait. You can no longer fish with an empty hook — you need bait, bait, or both.
 
-- The bait no longer increases the expectation. In vanilla, Lure increases the chance of rare fish, but lengthens the biting time. Now the bait either speeds up fishing, or at least does not slow it down.
+- Baits no longer slow down the bite. In vanilla, the bait increased the chance of rare fish, but increased the waiting time. Now it speeds up fishing or at least does not slow it down.
 
-- The dependence of biting on weather conditions. Now the intensity of fish biting in the game depends on the weather, time of day, wind strength and direction, as well as meteorological events such as aurora or electrostatic fog.
+- Biting depends on the weather. The intensity is influenced by the weather, the time of day, the strength and direction of the wind, as well as the northern lights and electrostatic fog.
 
-- Depletion of ice fishing holes. Now the fish in the hole is not infinite, and its quantity depends on meteorological conditions. From time to time, you will have to give the old fishing spots a few days to rest in order for the fish to return there again.
+- The wells are depleted. The fish in the hole is not infinite, its quantity depends on the weather. From time to time, old places need to be given a few days of rest.
 
-- Tying fish to baits and lures. Now every fish has a penchant for a certain type of bait/bait. For example, goldeye will not peck at meat baits, and predatory fish will not peck at corn.
+- The fish is tied to baits. Each species has its own preferences: a minnow will not bite meat baits, a predator will not bite corn.
 
-- Expanding the range of baits. It is now possible to use some food items as bait for fishing, such as raw meat, animal fat, and some canned goods.
+- An extended set of baits. Food can be used as bait: raw meat, animal fat, and some canned goods.
+
+**New content:**
+
+- 10 new fish species. 5 freshwater species (pike, grayling, dolly varden, lake trout and lake minnow) and 5 marine species (halibut, chinook, menek, herring and sardine). Sardines, lake minnow and herring can be used as bait for large fish.
+
+- 4 new tackles (lures). Bottom Tackle, Flies Garland, Jighook Garland and Squid Chain. Each one will help you catch some fish more efficiently.
+
+- A system of settings. Now the mod has a dependency on Mod Settings and a network of settings that will help you customize the mod to your style of play. 
+
+- Localization. All the mod's content has been translated into Russian and English.
+
+**Dependencies:**
+
+- [ModComponent](https://github.com/MonsieurMeh/ModComponent)
+- [ModSettings](https://github.com/DigitalzombieTLD/ModSettings/)
+
+**Installation:**
+
+1. Install MelonLoader for The Long Dark.
+2. Install ModComponent and ModSettings.
+3. Copy FishingPlus.dll and FishingPlus.modcomponent to the Mods folder in the game.
+4. Launch the game.
