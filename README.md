@@ -31,6 +31,10 @@ A mod for The Long Dark that redesigns fishing: adds new fish and baits, makes b
 
 - Compatibility with **ScaledFishMod** _by BaltaZar_.
 
+**Materials:**
+
+- [Assets (models, textures, icons)](https://drive.google.com/drive/folders/1Wp6KJF1uSgzEHIn3nyqEHp8l1hNrqm13?usp=drive_link)
+
 **Dependencies:**
 
 - [ModComponent](https://github.com/MonsieurMeh/ModComponent)
