@@ -21,7 +21,7 @@ A mod for The Long Dark that redesigns fishing: adds new fish and baits, makes b
 
 **New content:**
 
-- 10 new fish species. 5 freshwater species (pike, grayling, dolly varden, lake trout and lake minnow) and 5 marine species (halibut, chinook, menek, herring and sardine). Sardines, lake minnow and herring can be used as bait for large fish.
+- 10 new fish species. 5 freshwater species (pike, grayling, dolly varden, lake trout and lake minnow) and 5 marine species (halibut, chinook, cusk, herring and sardine). Sardines, lake minnow and herring can be used as bait for large fish.
 
 - 4 new tackles (lures). Bottom Tackle, Flies Garland, Jighook Garland and Squid Chain. Each one will help you catch some fish more efficiently.
 
